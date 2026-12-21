@@ -27,6 +27,12 @@ jobs:
         with:
           node-version: 20
 
+      - name: Prepare project files
+        run: |
+          mkdir -p src
+          cp main.jsx src/main.jsx
+          cp style.css src/style.css
+
       - name: Install dependencies
         run: npm install
 
