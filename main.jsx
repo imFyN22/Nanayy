@@ -4,11 +4,11 @@ import { AnimatePresence, motion } from "framer-motion";
 import "./style.css";
 
 const scenes = [
-  { image: "/images/scene-1-boy-cat.png", alt: "Cowok memeluk kucing di kamar saat sunset", kind: "tap" },
-  { image: "/images/scene-2-nanay-room.png", alt: "Nanay berhijab di ruangan hangat", line: "YAYANGGGGGG!" },
-  { image: "/images/scene-3-tidung-sunset.png", alt: "Nanay di tepi danau Tidung Island saat sunset", line: "yayang sayang aku gaaaa!?" },
-  { image: "/images/scene-4-tidung-night.png", alt: "Nanay di tepi danau pada malam hari", line: "masaa udahh cantik imut gini ga disayang sihh" },
-  { image: "/images/scene-5-kids.png", alt: "Dua karakter anak kecil duduk berdampingan", line: "coba usap kepala kitaaa", kind: "pet" }
+  { image: "./images/scene-1-boy-cat.png", alt: "Cowok memeluk kucing di kamar saat sunset", kind: "tap" },
+  { image: "./images/scene-2-nanay-room.png", alt: "Nanay berhijab di ruangan hangat", line: "YAYANGGGGGG!" },
+  { image: "./images/scene-3-tidung-sunset.png", alt: "Nanay di tepi danau Tidung Island saat sunset", line: "yayang sayang aku gaaaa!?" },
+  { image: "./images/scene-4-tidung-night.png", alt: "Nanay di tepi danau pada malam hari", line: "masaa udahh cantik imut gini ga disayang sihh" },
+  { image: "./images/scene-5-kids.png", alt: "Dua karakter anak kecil duduk berdampingan", line: "coba usap kepala kitaaa", kind: "pet" }
 ];
 
 function App() {
